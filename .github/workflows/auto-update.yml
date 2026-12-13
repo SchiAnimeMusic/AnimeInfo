@@ -5,8 +5,8 @@ permissions:
 
 on:
   schedule:
-    # 毎日日本時間午前10時（UTC午前1時）に実行
-    - cron: '0 1 * * *'
+    # 毎週月曜日の日本時間午前10時（UTC午前1時）に実行
+    - cron: '0 1 * * 1'
   # 手動実行も可能
   workflow_dispatch:
 
