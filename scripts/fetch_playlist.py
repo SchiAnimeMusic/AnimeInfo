@@ -301,6 +301,11 @@ class PlaylistFetcher:
             candidate = 'ゴジラ S.P'
         if 'Dr.STONE' in title_text or 'Dr STONE' in title_text:
             candidate = 'Dr.STONE'
+        if re.search(
+            r'ロシデレ|時々?ボソッとロシア語でデレる隣のアーリャさん',
+            f'{title_text}\n{description_text}',
+        ):
+            candidate = '時々ボソッとロシア語でデレる隣のアーリャさん'
 
         series_name = candidate or (title_text or description_text or 'Unknown')
         series_key = self._normalize_series_key(series_name) or self._normalize_series_key(

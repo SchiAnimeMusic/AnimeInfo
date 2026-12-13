@@ -220,5 +220,29 @@
       "segment_label": "OP",
       "priority_order": 0
     }
+  },
+  {
+    "id": "rosidere-abbreviation-song-title",
+    "title": "【ロシデレ】「ハナモヨイ 」｜ノンクレジットエンディング(第12話)",
+    "expected": {
+      "series_name": "時々ボソッとロシア語でデレる隣のアーリャさん",
+      "series_key": "時々ボソッとロシア語でデレる隣のアーリャさん",
+      "anime_key": "時々ボソッとロシア語でデレる隣のアーリャさん",
+      "tag": "ed",
+      "segment_label": "ED",
+      "priority_order": 1
+    }
+  },
+  {
+    "id": "rosidere-full-title-op",
+    "title": "TVアニメ『時々ボソッとロシア語でデレる隣のアーリャさん』ノンクレジットOP",
+    "expected": {
+      "series_name": "時々ボソッとロシア語でデレる隣のアーリャさん",
+      "series_key": "時々ボソッとロシア語でデレる隣のアーリャさん",
+      "anime_key": "時々ボソッとロシア語でデレる隣のアーリャさん",
+      "tag": "op",
+      "segment_label": "OP",
+      "priority_order": 0
+    }
   }
 ]
